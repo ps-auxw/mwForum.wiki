@@ -1,0 +1,4 @@
+# Addons
+
+* [quickedit2.25.2.zip](https://github.com/ps-auxw/mwForum/files/4048521/quickedit2.25.2.zip)
+* [quickreply2.24.0.zip](https://github.com/ps-auxw/mwForum/files/4048535/quickreply2.24.0.zip)
